@@ -1,0 +1,17 @@
+# GUI Framework
+PyQt6>=6.6.0
+
+# Translation API
+anthropic>=0.40.0
+
+# Document handlers
+python-docx>=1.1.0      # Word .docx
+openpyxl>=3.1.2          # Excel .xlsx
+python-pptx>=0.6.23      # PowerPoint .pptx
+PyMuPDF>=1.24.0          # PDF reading & writing (fitz)
+
+# Utility
+typing-extensions>=4.9.0
+
+# Build tool (optional - chỉ dùng khi đóng gói thành .exe)
+# pyinstaller>=6.3.0

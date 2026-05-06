@@ -1,0 +1,9 @@
+Sự tồn tại của file này khiến ProTranslator chạy ở chế độ PORTABLE.
+
+Chế độ Portable:
+- Config được lưu trong thư mục portable_data/ bên cạnh file .exe
+- Không ghi vào %APPDATA% hay registry
+- Có thể chạy từ USB, Dropbox, OneDrive...
+- Mang đi đâu cũng giữ nguyên cài đặt và API key
+
+Để chuyển sang chế độ INSTALLED (lưu config vào %APPDATA%): xóa file này.
